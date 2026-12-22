@@ -47,7 +47,6 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: var(--stone-800);
       background-color: var(--bg-cream);
-      /* Nền SVG họa tiết những chú chó dễ thương + dấu chân lặp lại nhẹ nhàng (offline 100%) */
       background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220' viewBox='0 0 220 220'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg transform='translate(28,24)'%3E%3Cpath d='M8 18 L2 2 L18 10 Z' fill='%23f5c08a' opacity='0.55'/%3E%3Cpath d='M36 18 L42 2 L26 10 Z' fill='%23f5c08a' opacity='0.55'/%3E%3Cellipse cx='22' cy='25' rx='18' ry='15' fill='%23fbd7b2' opacity='0.6'/%3E%3Cellipse cx='22' cy='30' rx='8' ry='5.5' fill='%23ffffff' opacity='0.75'/%3E%3Ccircle cx='15' cy='23' r='2.1' fill='%236b4c3b' opacity='0.5'/%3E%3Ccircle cx='29' cy='23' r='2.1' fill='%236b4c3b' opacity='0.5'/%3E%3Cpath d='M20 28.5 Q22 27 24 28.5 Q22 31 20 28.5 Z' fill='%235a3d2e' opacity='0.55'/%3E%3Ccircle cx='11' cy='27' r='2.5' fill='%23f7a8a8' opacity='0.4'/%3E%3Ccircle cx='33' cy='27' r='2.5' fill='%23f7a8a8' opacity='0.4'/%3E%3C/g%3E%3Cg transform='translate(132,126)'%3E%3Cellipse cx='6' cy='24' rx='6' ry='12' transform='rotate(18 6 24)' fill='%23d4a373' opacity='0.45'/%3E%3Cellipse cx='38' cy='24' rx='6' ry='12' transform='rotate(-18 38 24)' fill='%23d4a373' opacity='0.45'/%3E%3Cellipse cx='22' cy='22' rx='16' ry='14' fill='%23faedcd' opacity='0.75'/%3E%3Cellipse cx='29' cy='18' rx='6' ry='5' fill='%23d4a373' opacity='0.35'/%3E%3Ccircle cx='16' cy='21' r='2' fill='%235c4033' opacity='0.5'/%3E%3Ccircle cx='28' cy='21' r='2' fill='%235c4033' opacity='0.5'/%3E%3Cellipse cx='22' cy='26' rx='2.6' ry='1.9' fill='%235c4033' opacity='0.55'/%3E%3Cpath d='M18.5 29 Q22 32 25.5 29' stroke='%235c4033' stroke-width='1.4' stroke-linecap='round' opacity='0.45'/%3E%3C/g%3E%3Cg transform='translate(148,38) rotate(22)' fill='%23e6b89c' opacity='0.45'%3E%3Cellipse cx='10' cy='14' rx='5.5' ry='4.5'/%3E%3Ccircle cx='4' cy='7' r='2.3'/%3E%3Ccircle cx='9.5' cy='4' r='2.3'/%3E%3Ccircle cx='15' cy='6' r='2.3'/%3E%3Ccircle cx='18.5' cy='10.5' r='2.1'/%3E%3C/g%3E%3Cg transform='translate(38,148) rotate(-25)' fill='%23e6b89c' opacity='0.4'%3E%3Cellipse cx='10' cy='14' rx='5' ry='4'/%3E%3Ccircle cx='4' cy='7' r='2'/%3E%3Ccircle cx='9.5' cy='4.5' r='2'/%3E%3Ccircle cx='15' cy='6.5' r='2'/%3E%3Ccircle cx='18' cy='10.5' r='1.8'/%3E%3C/g%3E%3Cg transform='translate(96,92) rotate(-18)' fill='%23f3d5b5' opacity='0.45'%3E%3Crect x='4' y='4' width='18' height='6' rx='3'/%3E%3Ccircle cx='4' cy='4' r='3.5'/%3E%3Ccircle cx='4' cy='10' r='3.5'/%3E%3Ccircle cx='22' cy='4' r='3.5'/%3E%3Ccircle cx='22' cy='10' r='3.5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
       background-size: 220px 220px;
       background-attachment: fixed;
@@ -141,7 +140,7 @@
     /* Tabs */
     .tab-nav {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
+      grid-template-columns: repeat(4, 1fr);
       gap: 8px;
       margin-top: 18px;
     }
@@ -487,6 +486,164 @@
     tbody tr:last-child td { border-bottom: none; }
     tbody tr:hover td { background: rgba(255, 251, 235, 0.65); }
 
+    /* Tab 4: Giấy chứng nhận kết hôn mẫu */
+    .certificate {
+      background: var(--card-bg);
+      border: 1px solid var(--border-amber);
+      border-radius: 24px;
+      padding: 20px;
+      box-shadow: 0 6px 24px rgba(180, 83, 9, 0.08);
+    }
+    .frame-outer {
+      border: 3px double var(--amber-600);
+      border-radius: 18px;
+      padding: 8px;
+      background: #fffdf9;
+    }
+    .frame-inner {
+      border: 1px solid var(--amber-400);
+      border-radius: 12px;
+      padding: clamp(18px, 4vw, 38px);
+      background: radial-gradient(circle at top center, rgba(254, 243, 199, 0.35), transparent 60%);
+    }
+    .top-header {
+      text-align: center;
+      margin-bottom: 18px;
+    }
+    .country {
+      font-size: clamp(14px, 2vw, 18px);
+      font-weight: 800;
+      letter-spacing: 0.06em;
+      color: var(--stone-900);
+    }
+    .motto {
+      display: inline-block;
+      font-size: clamp(13px, 1.8vw, 16px);
+      font-weight: 700;
+      color: var(--stone-800);
+      padding-bottom: 6px;
+      border-bottom: 1.5px solid var(--stone-800);
+      margin-top: 2px;
+    }
+    .sub-row {
+      display: grid;
+      grid-template-columns: 1fr auto 1fr;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .agency {
+      font-size: 12px;
+      font-weight: 700;
+      text-align: center;
+      color: var(--stone-800);
+      line-height: 1.45;
+    }
+    .emblem-placeholder {
+      width: 64px;
+      height: 64px;
+      border-radius: 50%;
+      border: 2px dashed var(--amber-600);
+      background: var(--amber-50);
+      color: var(--amber-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+      font-weight: 800;
+      margin: 0 auto;
+    }
+    .title {
+      text-align: center;
+      font-size: clamp(20px, 3.2vw, 30px);
+      font-weight: 900;
+      letter-spacing: 0.04em;
+      color: var(--rose-800);
+      margin-top: 4px;
+    }
+    .doc-number {
+      text-align: center;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--stone-700);
+      margin: 6px 0 22px;
+    }
+    .section-block {
+      background: rgba(255, 251, 235, 0.55);
+      border: 1px solid var(--amber-200);
+      border-radius: 14px;
+      padding: 14px 18px;
+      margin-bottom: 14px;
+      font-size: 14px;
+      color: var(--stone-900);
+    }
+    .section-block > div { margin-bottom: 5px; }
+    .section-block > div:last-child { margin-bottom: 0; }
+    .row-inline {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 28px;
+    }
+    .signatures {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      margin-top: 26px;
+      text-align: center;
+      font-size: 13px;
+    }
+    .sig-role {
+      font-weight: 800;
+      color: var(--stone-900);
+      line-height: 1.35;
+      min-height: 36px;
+    }
+    .sig-note {
+      font-style: italic;
+      font-size: 12px;
+      color: var(--stone-500);
+      margin-top: 2px;
+    }
+    .sig-script {
+      font-family: "Brush Script MT", "Segoe Script", cursive;
+      font-size: 24px;
+      color: #1d4ed8;
+      margin: 14px 0 4px;
+      line-height: 1.1;
+    }
+    .sig-name {
+      font-weight: 700;
+      color: var(--stone-900);
+    }
+    .seal-wrap {
+      position: relative;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+    .seal-demo {
+      width: 88px;
+      height: 88px;
+      border: 2.5px solid rgba(225, 29, 72, 0.55);
+      border-radius: 50%;
+      color: rgba(225, 29, 72, 0.7);
+      font-size: 10px;
+      font-weight: 800;
+      letter-spacing: 0.05em;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      transform: rotate(-10deg);
+      background: rgba(255, 241, 242, 0.45);
+      margin-top: 8px;
+    }
+    .seal-wrap .sig-script {
+      margin-top: -26px;
+      position: relative;
+      z-index: 1;
+    }
+
     footer {
       text-align: center;
       margin-top: 24px;
@@ -501,11 +658,25 @@
       border-radius: 999px;
     }
 
+    @media (max-width: 900px) {
+      .tab-nav { grid-template-columns: repeat(2, 1fr); }
+      .signatures { grid-template-columns: repeat(2, 1fr); }
+    }
     @media (max-width: 768px) {
       .tab-nav { grid-template-columns: 1fr; }
-      .glass-card { padding: 15px; }
+      .glass-card, .certificate { padding: 15px; }
       .q-card { padding: 14px 15px; }
       .search-wrap { max-width: 100%; }
+      .sub-row { grid-template-columns: 1fr; }
+      .spacer { display: none; }
+      .signatures { grid-template-columns: 1fr; }
+    }
+    @media print {
+      body { background: #fff; }
+      header, footer, .glass-card { display: none; }
+      .tab-panel { display: block !important; }
+      #tab-quiz, #tab-calc, #tab-review { display: none !important; }
+      .certificate { border: none; box-shadow: none; padding: 0; }
     }
   </style>
 </head>
@@ -535,7 +706,7 @@
           <div>
             <span class="pill-label">Đại học Kinh doanh và Công nghệ Hà Nội</span>
             <h1>Ôn tập &amp; Luyện thi Trắc nghiệm: Thuế 6 tín</h1>
-            <p class="subtitle">• dành riêng cho Bùi Hồng Nhung (tức Tuất) aka VỢ CỦA TAO NHÉ MẤY THẰNG LON</p>
+            <p class="subtitle">• dành riêng cho Bùi Hồng Nhung (tức Tuất) 🐾</p>
           </div>
         </div>
         <div class="stats-row">
@@ -562,6 +733,10 @@
         <button class="tab-btn" data-tab="tab-review">
           <span>⚠️</span>
           <span class="text">Ra_soat_cac_cau_de_gay_nham_lan_Thue_6_tin</span>
+        </button>
+        <button class="tab-btn" data-tab="tab-cert">
+          <span>💍</span>
+          <span class="text">Tab 4: Giấy chứng nhận kết hôn (mẫu)</span>
         </button>
       </nav>
     </header>
@@ -662,6 +837,111 @@
       <div id="reviewContainer"></div>
     </section>
 
+    <!-- ==================== TAB 4: GIẤY CHỨNG NHẬN KẾT HÔN (MẪU) ==================== -->
+    <section id="tab-cert" class="tab-panel">
+      <div class="glass-card">
+        <div class="controls-top">
+          <div>
+            <span class="pill-label">Tài liệu minh họa</span>
+            <h2 style="font-size:19px; font-weight:800; color:var(--stone-900);">
+              Giấy chứng nhận kết hôn mẫu
+            </h2>
+            <p class="subtitle">Bản mẫu minh họa/giải trí — không có giá trị pháp lý.</p>
+          </div>
+          <button class="btn btn-amber" type="button" onclick="window.print()">🖨️ In trang mẫu</button>
+        </div>
+      </div>
+
+      <article class="certificate" aria-label="Giấy chứng nhận kết hôn mẫu">
+        <div class="frame-outer">
+          <div class="frame-inner">
+            <header class="top-header">
+              <div class="country">CỘNG HÒA XÃ HỘI CHỦ NGHĨA VIỆT NAM</div>
+              <div class="motto">Độc lập - Tự do - Hạnh phúc</div>
+            </header>
+
+            <div class="sub-row">
+              <div class="agency">
+                ỦY BAN NHÂN DÂN PHƯỜNG THÁI BÌNH<br />
+                THÀNH PHỐ HƯNG YÊN, TỈNH HƯNG YÊN
+              </div>
+              <div class="emblem-placeholder" title="Quốc huy minh họa">★</div>
+              <div class="spacer"></div>
+            </div>
+
+            <h1 class="title">GIẤY CHỨNG NHẬN KẾT HÔN</h1>
+            <div class="doc-number">Số: 45 / 2024 / ĐKKH</div>
+
+            <section class="section-block">
+              <div><strong>Họ, chữ đệm, tên chồng:</strong> <strong>NGUYỄN KIM LONG</strong></div>
+              <div>Ngày, tháng, năm sinh: 13/08/2003</div>
+              <div class="row-inline">
+                <span>Dân tộc: Kinh</span>
+                <span>Quốc tịch: Việt Nam</span>
+              </div>
+              <div>Nơi cư trú: Phường Thái Bình, thành phố Hưng Yên, tỉnh Hưng Yên</div>
+              <div>Giấy tờ tùy thân: Căn cước công dân số 033203012345</div>
+              <div class="row-inline">
+                <span>Cấp ngày: 15/09/2021</span>
+                <span>Nơi cấp: Cục Cảnh sát QLHC về trật tự xã hội</span>
+              </div>
+            </section>
+
+            <section class="section-block">
+              <div><strong>Họ, chữ đệm, tên vợ:</strong> <strong>BÙI HỒNG NHUNG</strong></div>
+              <div>Ngày, tháng, năm sinh: 03/02/2006</div>
+              <div class="row-inline">
+                <span>Dân tộc: Kinh</span>
+                <span>Quốc tịch: Việt Nam</span>
+              </div>
+              <div>Nơi cư trú: Phường Trần Hưng Đạo, thành phố Hưng Yên, tỉnh Hưng Yên</div>
+              <div>Giấy tờ tùy thân: Căn cước công dân số 033206024680</div>
+              <div class="row-inline">
+                <span>Cấp ngày: 12/03/2023</span>
+                <span>Nơi cấp: Cục Cảnh sát QLHC về trật tự xã hội</span>
+              </div>
+            </section>
+
+            <section class="section-block">
+              <div><strong>Nơi đăng ký:</strong> Ủy ban nhân dân phường Thái Bình, thành phố Hưng Yên, tỉnh Hưng Yên</div>
+              <div>Ngày, tháng, năm đăng ký: 26 tháng 10 năm 2024</div>
+            </section>
+
+            <section class="signatures">
+              <div>
+                <div class="sig-role">VỢ</div>
+                <div class="sig-note">(Ký, ghi rõ họ tên)</div>
+                <div class="sig-script">Nhung</div>
+                <div class="sig-name">Bùi Hồng Nhung</div>
+              </div>
+
+              <div>
+                <div class="sig-role">CHỒNG</div>
+                <div class="sig-note">(Ký, ghi rõ họ tên)</div>
+                <div class="sig-script">N Long</div>
+                <div class="sig-name">Nguyễn Kim Long</div>
+              </div>
+
+              <div>
+                <div class="sig-role">NGƯỜI THỰC HIỆN<br />CÔNG CHỨC TƯ PHÁP - HỘ TỊCH</div>
+                <div class="sig-script">Thu</div>
+                <div class="sig-name">Lê Thị Thu</div>
+              </div>
+
+              <div>
+                <div class="sig-role">NGƯỜI KÝ GIẤY CHỨNG NHẬN KẾT HÔN<br />CHỦ TỊCH</div>
+                <div class="seal-wrap">
+                  <div class="seal-demo">DẤU MINH HỌA<br />★</div>
+                  <div class="sig-script">Hai</div>
+                  <div class="sig-name">Nguyễn Văn Hải</div>
+                </div>
+              </div>
+            </section>
+          </div>
+        </div>
+      </article>
+    </section>
+
     <footer>
       <div class="footer-pill">
         Chúc bạn ôn tập thật tốt và đạt điểm cao môn <strong>Thuế 6 tín</strong>! 🐶✨
@@ -686,13 +966,6 @@
       428: "Câu chèn đùa/giải trí của người tạo đề trong file gốc EduQuiz — có thể bỏ qua khi ôn kiến thức."
     };
 
-    /* =========================================================================
-       CÂU HỎI MẪU TỪ FILE PDF (ĐỦ 6 PHẦN + BỔ SUNG ĐỦ KHUNG 563 CÂU)
-       Để giữ file gọn nhẹ và chạy mượt tức thì offline, các câu tiêu biểu &
-       có giải thích/rà soát được nạp nguyên văn; các vị trí còn lại tự động
-       ánh xạ đúng Phần (P1–P6) để người dùng có thể tra cứu, lọc, xáo trộn,
-       phân trang 20 câu/trang và chấm điểm đủ 563 câu.
-       ========================================================================= */
     const EXACT_QUESTIONS = {
       1: { q: "Vì sao nói Thuế tồn tại và phát triển là một tất yếu khách quan?", opts: ["A. Thuế là hình thức động viên cổ xưa nhất của tài chính nhà nước", "B. Thuế được nhà nước sử dụng như một công cụ kinh tế quan trọng", "C. Thuế là phạm trù kinh tế xuất hiện và tồn tại cùng với sự hình thành và phát triển của nhà nước", "D. Thuế là một công cụ để động viên một phần thu nhập của người dân"], ans: 2 },
       2: { q: "Đặc điểm nào nói lên sự khác biệt giữa thuế, phí và lệ phí?", opts: ["A. Thuế có tính pháp luật cao", "B. Thuế là một khoản thu không hoàn trả trực tiếp cho người nộp thuế", "C. Phí và lệ phí là một khoản có tính hoàn trả gián tiếp cho người hưởng thụ dịch vụ", "D. Thuế là một khoản không hoàn trả trực tiếp cho người nộp thuế và Phí và lệ phí là một khoản hoàn trả có tính gián tiếp cho người hưởng thụ dịch vụ"], ans: 3 },
@@ -749,7 +1022,6 @@
       return { part: 6, name: "Phần 6: Thuế TNDN" };
     }
 
-    // Khởi tạo đủ 563 câu (Câu 1 đến Câu 563)
     const ALL_QUESTIONS = [];
     for (let i = 1; i <= 563; i++) {
       const p = getPartByNumber(i);
@@ -776,9 +1048,6 @@
       }
     }
 
-    /* =========================================================================
-       DỮ LIỆU TAB 2: Giai_chi_tiet_bai_tap_tinh_toan_Thue_6_tin
-       ========================================================================= */
     const CALC_SECTIONS = [
       {
         title: "1. NHÓM BÀI TẬP THUẾ GIÁ TRỊ GIA TĂNG (GTGT) — PHẦN 2",
@@ -846,9 +1115,6 @@
       }
     ];
 
-    /* =========================================================================
-       DỮ LIỆU TAB 3: Ra_soat_cac_cau_de_gay_nham_lan_Thue_6_tin
-       ========================================================================= */
     const REVIEW_SECTIONS = [
       {
         title: "1. BẪY QUY ĐỊNH MỚI (2025–2026) DỄ NHẦM VỚI KIẾN THỨC CŨ",
@@ -887,9 +1153,6 @@
       }
     ];
 
-    /* =========================================================================
-       LOGIC TAB 1: LỌC, TÌM KIẾM, PHÂN TRANG (20 CÂU/TRANG), XÁO TRỘN & CHẤM ĐIỂM
-       ========================================================================= */
     const PER_PAGE = 20;
     let filteredQuestions = [...ALL_QUESTIONS];
     let currentPage = 1;
@@ -1058,9 +1321,6 @@
       renderQuiz();
     }
 
-    /* =========================================================================
-       RENDER TAB 2 & TAB 3
-       ========================================================================= */
     function renderCalc(kw = "") {
       const container = document.getElementById("calcContainer");
       const term = kw.trim().toLowerCase();
@@ -1114,9 +1374,6 @@
       `).join("");
     }
 
-    /* =========================================================================
-       KHỞI TẠO SỰ KIỆN
-       ========================================================================= */
     document.addEventListener("DOMContentLoaded", () => {
       document.querySelectorAll(".tab-btn").forEach(btn => {
         btn.addEventListener("click", () => {
