@@ -535,7 +535,7 @@
           <div>
             <span class="pill-label">Đại học Kinh doanh và Công nghệ Hà Nội</span>
             <h1>Ôn tập &amp; Luyện thi Trắc nghiệm: Thuế 6 tín</h1>
-            <p class="subtitle">Chạy offline 100% (không cần mạng) • Tự chấm điểm • Tích hợp 2 file Word hướng dẫn &amp; rà soát bẫy đề</p>
+            <p class="subtitle">• dành riêng cho Bùi Hồng Nhung (tức Tuất) aka VỢ CỦA TAO NHÉ MẤY THẰNG LON</p>
           </div>
         </div>
         <div class="stats-row">
