@@ -706,7 +706,7 @@
           <div>
             <span class="pill-label">Đại học Kinh doanh và Công nghệ Hà Nội</span>
             <h1>Ôn tập &amp; Luyện thi Trắc nghiệm: Thuế 6 tín</h1>
-            <p class="subtitle">• dành riêng cho Bùi Hồng Nhung (tức Tuất) 🐾</p>
+            <p class="subtitle">• dành riêng cho Bùi Hồng Nhung (tức Tuất) 🐾 aka VỢ THẰNG LONG NÀY NHÉ MẤY THẰNG LON</p>
           </div>
         </div>
         <div class="stats-row">
